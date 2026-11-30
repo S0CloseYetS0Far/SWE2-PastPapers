@@ -3,13 +3,13 @@ import json, re, sys, os, shutil
 sys.stdout.reconfigure(encoding="utf-8")
 import qb
 
-FILES = ["data_F26a", "data_M26b", "data_F25b", "data_M25b", "data_M25a", "data_F24c", "data_M24c", "data_F24b",
+FILES = ["data_M26c", "data_F26a", "data_M26b", "data_F25b", "data_M25b", "data_M25a", "data_F24c", "data_M24c", "data_F24b",
          "data_M24b", "data_F24a", "data_M24a", "data_F23c", "data_F23b", "data_F23a", "data_M22", "data_Q", "data_2021"]
 for f in FILES:
     __import__(f)
 
 # newest first
-RANK = ["M26b", "F26a", "F25x", "F25b", "M25b", "M25a", "F24c", "M24c", "F24b", "M24b", "F24a", "M24a",
+RANK = ["M26c", "M26b", "F26a", "F25x", "F25b", "M25b", "M25a", "F24c", "M24c", "F24b", "M24b", "F24a", "M24a",
         "F23c", "F23b", "F23a", "M22b2", "M22b1", "Q22b", "Q22a", "M22a", "F21a", "M21c", "M21b", "M21a", "Q21"]
 assert set(RANK) == set(qb.SOURCES), set(qb.SOURCES) ^ set(RANK)
 

@@ -15,19 +15,26 @@ CHAPTERS = {
     10: {"title": "Other Topics (Formal Verification, TDD, Patterns)", "deck": None},
 }
 
-# data_*.py files were written before the course order was corrected; map their numbers to CHAPTERS.
+# Older data_*.py files were written before the course order was corrected; map their numbers to CHAPTERS.
+# Sources registered with legacy=False already use the CHAPTERS numbering.
 RENUMBER = {4: 5, 5: 4, 6: 7, 7: 6}
 
 SOURCES = {}
 
 
-def src(id, label, file):
+def src(id, label, file, legacy=True):
     SOURCES[id] = {"id": id, "label": label, "file": file}
+    if not legacy:
+        MODERN.add(id)
+
+
+MODERN = set()
 
 
 def _add(d):
     assert d["id"] not in BY_ID, "duplicate id " + d["id"]
-    d["ch"] = RENUMBER.get(d["ch"], d["ch"])
+    if d["from"][0]["s"] not in MODERN:
+        d["ch"] = RENUMBER.get(d["ch"], d["ch"])
     assert d["ch"] in CHAPTERS, d
     Q.append(d)
     BY_ID[d["id"]] = d
