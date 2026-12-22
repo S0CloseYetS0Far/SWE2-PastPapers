@@ -28,7 +28,7 @@ mcq("F24b-1-4", 4, "3, 12, 13", "Code readability",
 mcq("F24b-1-5", 8, "", "Testing terms",
     "Identify the term which is <b>not</b> related to testing.",
     ["Failure", "Error", "Test bot", "Test case"], "c",
-    "Failure, error and test case are standard testing terms (a test case produces a failure caused by an error/fault). \"Test bot\" is not a testing term in the course. (Software testing has no deck in your slides.)",
+    "Failure, error and test case are standard testing terms (a test case produces a failure caused by an error/fault). \"Test bot\" is not a testing term in the course.",
     S, "Q1.5", 1)
 mcq("F24b-1-6", 7, 13, "Reliability terminology",
     "A characteristic of a software system that can lead to a system error is known as?",
@@ -38,7 +38,7 @@ mcq("F24b-1-6", 7, 13, "Reliability terminology",
 mcq("F24b-1-7", 10, "", "Model checking",
     "A disadvantage of model checking in formal verification is:",
     ["Scalability", "Weak debugging capabilities", "It requires deep training", "Cannot be integrated within industrial development cycle"], "a",
-    "Model checking explores <b>every reachable state</b> of a finite-state model, so the number of states explodes as the system grows (the 'state explosion' problem) — it does not scale well to large systems. It gives good counter-examples for debugging and is used in industry. (Not in your slide decks.)",
+    "Model checking explores <b>every reachable state</b> of a finite-state model, so the number of states explodes as the system grows (the 'state explosion' problem) — it does not scale well to large systems. It gives good counter-examples for debugging and is used in industry. (The Formal Specification deck does not cover model checking.)",
     S, "Q1.7", 2)
 mcq("F24b-1-8", 7, 4, "Causes of failure",
     "Operational failure means:",
@@ -59,7 +59,7 @@ mcq("F24b-1-10", 6, 6, "Layers of protection",
 
 TF = [
     (1, 10, "", "Model checking is proven unsuccessful in detecting problems in the early stages of the development cycle.", False,
-     "Model checking is <b>successful</b> at finding problems early (on design models). Official model answer: F. (Not in your slide decks.)"),
+     "Model checking is <b>successful</b> at finding problems early (on design models). Official model answer: F. (Not covered in the Formal Specification deck.)"),
     (2, 6, 3, "Security engineering is only concerned with maintenance of systems such that they can resist malicious attacks.", False,
      "Security slide 3: tools, techniques and methods to support the <b>development and maintenance</b> of systems that can resist malicious attacks — not only maintenance."),
     (3, 4, 8, "Code reviews are an essential component of ensuring software quality.", True,
@@ -69,7 +69,7 @@ TF = [
     (5, 7, 25, "Mean Time Between Failures (MTBF) is a measure of reliability, representing the average time a system operates before a failure occurs.", True,
      "Dependability slide 25: MTBF \"measures the average length of time between observed failures.\""),
     (6, 10, "", "Model checking is a technique used in formal methods to verify the correctness of a system by exhaustively exploring all possible states.", True,
-     "Model checking builds a finite-state model and exhaustively checks every reachable state against the specification. (Not in your slide decks.)"),
+     "Model checking builds a finite-state model and exhaustively checks every reachable state against the specification. (Not covered in the Formal Specification deck.)"),
     (7, 4, 33, "Formal methods are always more expensive than traditional testing techniques.", False,
      "\"Always\" is wrong — formal methods have high up-front cost but can reduce later testing and rework costs, especially for critical systems. Source Code Quality slide 33 introduces formal methods."),
     (8, 7, 16, "A fault-tolerant system requires manual intervention to recover from faults.", False,
@@ -77,7 +77,7 @@ TF = [
     (9, 8, "", "Coverage monitoring is vital for white-box testing.", True,
      "White-box testing aims to exercise the code structure (statements, branches, paths), so coverage must be measured. Official model answer: T."),
     (10, 8, "", "The goal of a software tester is to find bugs, find them as early as possible and make sure they get fixed.", True,
-     "This is the classic definition of the tester's goal (Patton, Software Testing)."),
+     "The classic definition of the tester's goal (Patton). Testing slide 3: testing is \"executing a program with the intention of finding errors\"."),
 ]
 for n, ch, sl, q, a, e in TF:
     tf("F24b-2-%d" % n, ch, sl, "True / False", q, a, e, S, "Q2.%d" % n, 3)
@@ -108,7 +108,7 @@ short("F24b-4", 8, "", "Testing terminology fill-in",
             "______ is used to re-run the test scenarios quickly and repeatedly, that were performed manually in manual testing.",
             "______ refers to the set of tasks that ensure that the software correctly implements a specific function."]),
       ol(["<b>Smoke testing</b>", "<b>Validation</b>", "<b>Test Oracles</b>", "<b>Regression Testing</b>", "<b>Automation Testing</b>", "<b>Verification</b>"]),
-      "Verification = \"are we building the product right?\" (implements a function correctly); validation = \"are we building the right product?\" (traceable to customer requirements). A test oracle decides whether the output is correct. (Software testing has no deck in your slides.)",
+      "Verification = \"are we building the product right?\" (implements a function correctly); validation = \"are we building the right product?\" (traceable to customer requirements). A test oracle decides whether the output is correct. Testing slide 72: automation testing re-runs manual scenarios quickly and repeatedly; slide 75: regression testing. The other terms are not on the slides.",
       S, "Q4", 6)
 
 SYS = [

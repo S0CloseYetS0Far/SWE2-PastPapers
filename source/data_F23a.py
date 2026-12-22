@@ -6,7 +6,7 @@ src(S, "Final — 1st Semester 1445 (Fall 2023), official model answer", "Exams/
 mcq("F23a-1-1", 10, "", "TDD cycle",
     "Which of the following is <b>not</b> part of a Test Driven Development (TDD) cycle?",
     ["Write a successful test", "Write a failing test", "Make the test pass", "Refactoring"], "a",
-    "The TDD cycle is red → green → refactor: write a <b>failing</b> test first, make it pass, then refactor. You never start by writing a test that already succeeds. Official key: a.",
+    "The TDD cycle is red → green → refactor: write a <b>failing</b> test first, make it pass, then refactor. Testing slide 60: \"Your test should fail before you implement any code.\" Official key: a.",
     S, "Q1.1")
 also("F24b-1-1", S, "Q1.2")
 mcq("F23a-1-3", 10, "", "Object responsibilities",
@@ -55,15 +55,15 @@ mcq("F23a-1-10", 10, "", "Strategy pattern",
 
 TF = [
     (1, 9, "The majority of the software budget in large companies is devoted to changing and evolving existing software rather than developing new software.", True,
-     "Sommerville ch. 9: most of the budget goes to evolving existing software. Official key: T."),
+     "Evolution slide 4 states exactly this. Official key: T."),
     (2, 9, "Proposals for change are the driver for system evolution.", True,
-     "Sommerville ch. 9: change proposals drive system evolution. Official key: T."),
+     "Evolution slide 6: \"Proposals for change are the driver for system evolution.\" Official key: T."),
     (3, 9, "Reengineering aims to enhance the functionality of the software without making changes to its structure.", False,
-     "It is the opposite: re-engineering restructures or rewrites the system <b>without changing its functionality</b> to make it more maintainable (Intro slide 9: preventive maintenance). Official key: F."),
+     "It is the opposite: re-engineering restructures or rewrites the system <b>without changing its functionality</b> to make it more maintainable (Evolution slide 19). Official key: F."),
     (4, 9, "Ageing software can have high support costs.", True,
-     "Legacy/ageing software is expensive to maintain (outdated languages, degraded structure). Official key: T."),
+     "Evolution slide 16: \"Ageing software can have high support costs (e.g. old languages, compilers etc.).\" Official key: T."),
     (5, 9, "Refactoring is the process of making improvements to a program to accelerate degradation through change.", False,
-     "Refactoring improves a program to <b>slow down</b> degradation through change. Official key: F."),
+     "Evolution slide 25: refactoring improves a program to <b>slow down</b> degradation through change. Official key: F."),
     (7, 10, "Using finite state machines is a limitation of model checking.", True,
      "Model checking needs the system expressed as a finite-state model, which limits it (large or infinite state spaces cannot be fully explored). Official key: T."),
     (8, 4, "When a program is proven to be correct using formal verification, then we can say that the program is formally correct.", True,
@@ -90,7 +90,7 @@ short("F23a-3", 8, "", "Match testing terms",
       table(["Term", "Definition #"],
             [["Cluster Testing", "<b>8</b>"], ["Sanity Testing", "<b>7</b>"], ["Use-Based Testing", "<b>6</b>"], ["Smoke Testing", "<b>2</b>"],
              ["Automated Testing", "<b>1</b>"], ["Test Oracle", "<b>4</b>"], ["Regression Testing", "<b>5</b>"], ["Thread-Based Testing", "<b>3</b>"]]),
-      "Official model answer. Smoke = quick check of critical functions on a new build; sanity = unscripted subset of regression after a change; thread-based = classes responding to one event; cluster = a group of collaborating classes. (Software testing has no deck in your slides.)",
+      "Official model answer. Smoke = quick check of critical functions on a new build; sanity = unscripted subset of regression after a change; thread-based = classes responding to one event; cluster = a group of collaborating classes. Automated and regression testing are on Testing slides 72 and 75; the other terms are not on the slides.",
       S, "Q3")
 short("F23a-4", 6, "12, 13", "Security terminology — XYZ Corp",
       "Scenario: XYZ Corp is concerned about the security of its sensitive customer data stored in an online database. Fill each blank with the most appropriate term (no duplication).<br>"

@@ -12,12 +12,12 @@ mcq("F24c-1-2", 10, "", "Model checking limitation",
     "One major limitation of model checking is:",
     ["The verification occurs too late in the process", "It cannot guarantee the absence of bugs",
      "Difficult to scale when software grows", "Very weak debugging capabilities"], "c",
-    "Model checking explores every reachable state, so the state space explodes as the software grows — it is hard to <b>scale</b>. It is used early (on models) and gives counter-examples that help debugging. (Not in your slide decks.)",
+    "Model checking explores every reachable state, so the state space explodes as the software grows — it is hard to <b>scale</b>. It is used early (on models) and gives counter-examples that help debugging. (The Formal Specification deck does not cover model checking.)",
     S, "Q1.2", 7)
 mcq("F24c-1-3", 10, "", "TDD cycle",
     "The Test-Driven Development cycle elements are:",
     ["Red, green, blue", "Red, green, refactor", "Write a test, make a test pass, refactor", "Both b and c"], "d",
-    "TDD cycle: <b>Red</b> — write a failing test; <b>Green</b> — write code to make the test pass; <b>Refactor</b> — clean up the code. Options b and c describe the same cycle. (TDD is only referenced as a reading on Source Code Quality slide 35.)",
+    "TDD cycle: <b>Red</b> — write a failing test; <b>Green</b> — write code to make the test pass; <b>Refactor</b> — clean up the code. Options b and c describe the same cycle. (Testing slide 64: \"Red, Green, Refactor\".)",
     S, "Q1.3", 7)
 mcq("F24c-1-4", 6, 44, "Penetration testing",
     "Which of the following best describes the process of actively attempting to gain unauthorized access to a system or network in order to identify and exploit vulnerabilities?",
@@ -48,20 +48,20 @@ short("F24c-2", 9, "", "Evolution & security fill-in",
             "______ is a specific protection mechanism built into the application itself, e.g. additional password protection.",
             "______ is a formal method for verifying an abstract representation of a system using a finite state machine."]),
       ol(["<b>Refactoring</b> … <b>Re-engineering</b>", "<b>Servicing</b> … <b>Phase-out</b>", "<b>Application-level protection</b>", "<b>Model checking</b>"]),
-      "Refactoring vs re-engineering and servicing vs phase-out come from software evolution (Sommerville ch. 9 — no deck in your slides). Application-level protection: Security slide 6. Model checking uses a finite-state model of the system (formal verification).",
+      "Refactoring vs re-engineering and servicing vs phase-out are on Evolution slides 5, 25 and 26. Application-level protection: Security slide 6. Model checking uses a finite-state model of the system (formal verification).",
       S, "Q2", 6)
 
 short("F24c-3-1", 8, "", "Cyclomatic complexity from a graph",
       "The following flow graph represents a program. Edges: 1→2, 1→6, 2→3, 2→4, 3→5, 4→5, 5→6, 6→7.<br>a) What is the cyclomatic complexity?<br>b) Write down the independent paths that should cover the test.",
       "a) E = 8, N = 7 → V(G) = 8 − 7 + 2 = <b>3</b> (2 decision nodes, 1 and 2, + 1)<br>"
       "b) <b>1-6-7</b> · <b>1-2-3-5-6-7</b> · <b>1-2-4-5-6-7</b>",
-      "Software-testing question (no deck in your slides). V(G) = E − N + 2.",
+      "Testing slide 23: V(G) = E − N + 2, or predicates + 1. Slides 27–29: independent paths.",
       S, "Q3.1", 5, img="F24c_cfg.jpg")
 short("F24c-3-2", 8, "", "Speeding fine — EP and BVA",
       "The system calculates the fine for speeding:<ul><li>1–10 km/h over the limit: 100 SAR</li><li>11–20 km/h over: 200 SAR</li><li>21–30 km/h over: 300 SAR</li><li>more than 30 km/h over: 400 SAR</li></ul>a) How many equivalence classes could be identified?<br>b) Write down all boundary values.",
       "a) <b>5 classes:</b> not speeding (≤ 0) · 1–10 · 11–20 · 21–30 · &gt; 30<br>"
       "b) <b>0, 1, 10, 11, 20, 21, 30, 31</b>",
-      "Software-testing question (no deck in your slides). Each fine band is one valid class; values at or below the limit form the extra class. Boundary values sit at the edges of each class.",
+      "Testing slides 48–53. Each fine band is one valid class; values at or below the limit form the extra class. Boundary values sit at the edges of each class.",
       S, "Q3.2", 5)
 
 TFQ = [

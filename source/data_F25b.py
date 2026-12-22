@@ -123,25 +123,25 @@ short("F25b-4A", 8, "", "CFG for bubble sort",
       "<b>Edges:</b> 1→2, 2→3 (T), 2→8 (F), 3→4 (T), 3→7 (F), 4→5 (T), 4→6 (F), 5→6, 6→3, 7→2, 8→9 (T), 8→10 (F), 9→11, 10→11 → E = 14, N = 11<br>"
       "<b>V(G)</b> = 14 − 11 + 2 = <b>5</b> (4 decisions: outer for, inner for, if, if N&lt;2 → 4 + 1 = 5)<br>"
       "<b>Basis paths:</b><br>1) 1-2-8-9-11<br>2) 1-2-8-10-11<br>3) 1-2-3-7-2-8-10-11<br>4) 1-2-3-4-6-3-7-2-8-10-11<br>5) 1-2-3-4-5-6-3-7-2-8-10-11",
-      "Software-testing question (no deck in your slides). Every loop condition and if-statement is a decision node; V(G) = E − N + 2 = decisions + 1. Each basis path adds one new edge.",
+      "Testing slides 20–29 (path-based testing). Every loop condition and if-statement is a decision node; V(G) = E − N + 2 = decisions + 1. Each basis path adds one new edge.",
       S, "Q4 Part A", 5)
 short("F25b-4B-1", 8, "", "Equivalence classes and BVA",
       "Function validateAge checks whether an integer input age falls within an acceptable range for a particular service. The valid age range is 18 to 65, inclusive.<br>a) What are the equivalence classes for black-box testing validateAge?<br>b) What values should be tested using Boundary Value Analysis?",
       "a) <b>age &lt; 18</b> (invalid) · <b>18 ≤ age ≤ 65</b> (valid) · <b>age &gt; 65</b> (invalid)<br>"
       "b) <b>17, 18, 65, 66</b> (optionally also 19 and 64)",
-      "Software-testing question (no deck in your slides). Boundary value analysis tests just below, on, and just above each boundary.",
+      "Slide 50: a range gives three partitions. Slide 53: test X, Y, just below X and just above Y.",
       S, "Q4 Part B.1–2", 6)
 short("F25b-4B-2", 8, "", "Black-box vs white-box",
       "What is the main difference between black-box testing and white-box testing?",
       "<b>White-box</b> testing tests the internal <b>structure</b> of the code (paths, branches) and finds design and code errors, but cannot find missing functions. "
       "<b>Black-box</b> testing tests the <b>function</b> from the specification without looking at the code; it can find requirements/specification errors and missing functions.",
-      "Software-testing question (no deck in your slides); this is the white-box vs black-box table used in the course.",
+      "Slide 11 (White-box vs. Black-box testing table); slides 9 and 10 explain both approaches.",
       S, "Q4 Part B.3", 6)
 short("F25b-4B-3", 10, "", "Test-driven development",
       "What is the main idea of Test-Driven Development (TDD)? Give one advantage of using TDD.",
       "<b>Test first:</b> write a (failing) unit test <i>before</i> writing the functional code, then write just enough code to pass it, then refactor.<br>"
       "<b>Advantages:</b> more tests → increased confidence in the code; yields many regression test cases; simpler, better-designed code; bugs found early.",
-      "TDD is not in your slide decks (Source Code Quality slide 35 only links to a TDD reading).",
+      "Testing slide 55: \"Test First! Write unit tests before functional code.\" Slide 60: the test should fail before you implement any code. Slide 70 (pros): yields lots of test cases; more tests lead to increased confidence.",
       S, "Q4 Part B.4–5", 6)
 short("F25b-5", 9, "", "Software evolution fill-in",
       "Choose the correct term to fill each blank.<br><b>Terms:</b> Software Evolution · Reverse Engineering · System Re-engineering · Software Change · Software Requirements · Software Maintenance · System Refactoring · Servicing · Phase-out · Software Architecture · Maintenance Prediction · Software Testing"
@@ -153,5 +153,5 @@ short("F25b-5", 9, "", "Software evolution fill-in",
             "When software enters the ______ stage, it may still be used, but no further changes are made to it."]),
       ol(["<b>Software Requirements</b>", "<b>Software Maintenance</b>", "<b>System Refactoring</b>",
           "<b>System Re-engineering</b>", "<b>Reverse Engineering</b>", "<b>Phase-out</b>"]),
-      "Software evolution has no deck in your slides (Sommerville ch. 9). Maintenance does not normally involve major architectural changes; refactoring improves structure; re-engineering happens after a system has been maintained for some time and costs rise; reverse engineering recovers the program's structure; in phase-out no further changes are made.",
+      "Evolution slides 3, 5, 13, 22, 25 and 26. Maintenance does not normally involve major architectural changes; refactoring improves structure; re-engineering happens after a system has been maintained for some time and costs rise; reverse engineering recovers the program's structure; in phase-out no further changes are made.",
       S, "Q5", 8)

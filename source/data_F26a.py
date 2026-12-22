@@ -109,18 +109,18 @@ short("F26a-4-1", 8, "", "CFG, cyclomatic complexity, basis paths",
       "<b>Edges (10):</b> 1→2, 2→3, 2→4, 2→5, 2→6 (no case matches), 3→6, 4→6, 5→6, 6→2 (loop), 6→7<br>"
       "<b>V(G)</b> = E − N + 2 = 10 − 7 + 2 = <b>5</b> (check: 4 decisions — 3 extra switch branches + the while — plus 1).<br>"
       "<b>Basis paths:</b><br>1) 1-2-6-7 (input 4)<br>2) 1-2-3-6-2-6-7 (input 1, then 4)<br>3) 1-2-4-6-2-6-7 (input 2, then 4)<br>4) 1-2-5-6-2-6-7 (input 3, then 4)<br>5) 1-2-6-2-6-7 (input 5, then 4)",
-      "This is a software-testing question (no deck in your slides folder). Cyclomatic complexity V(G) = E − N + 2 = number of decisions + 1; each basis path adds at least one new edge.",
+      "Testing slides 20–29 (path-based testing). Cyclomatic complexity V(G) = E − N + 2 = number of decisions + 1; each basis path adds at least one new edge.",
       S, "Q4 Part 1", 5)
 short("F26a-4-2", 8, "", "Equivalence partitions and BVA",
       "A method checkPass() accepts values between 60 and 100 inclusive [60 … 100].<br>a) Identify the equivalence partitions.<br>b) Using Boundary Value Analysis, list the values to be tested.",
       "a) Three partitions: <b>invalid &lt; 60</b> (e.g. 30) · <b>valid 60–100</b> (e.g. 80) · <b>invalid &gt; 100</b> (e.g. 120).<br>"
-      "b) Test at and around each boundary: <b>59, 60, 61, 99, 100, 101</b> (minimum set: 59, 60, 100, 101).",
-      "Software-testing question (no deck in your slides). Equivalence partitioning picks one value per class; boundary value analysis tests the edges of each class.",
+      "b) Four values: <b>59, 60, 100, 101</b> (just below, on each boundary, just above).",
+      "Slide 50: an input range [X … Y] gives three partitions. Slide 53: for a range, \"four values should be tested\": X, Y, just below X and just above Y, e.g. [1 … 12] → {0, 1, 12, 13}.",
       S, "Q4 Part 2.1", 6)
 short("F26a-4-3", 8, "", "Automated testing advantages",
       "Mention two advantages of Automated Testing.",
-      "Any two: tests run <b>faster</b> and can be <b>re-run cheaply</b> after every change (regression testing); results are <b>consistent/repeatable</b> with fewer human errors; tests are <b>reusable</b>; more tests can be run, increasing coverage.",
-      "Software-testing question (no deck in your slides).",
+      "Any two: <b>accuracy and completeness</b> of performance · accurate results log and summary reports · comprehensive information · <b>few manpower resources</b> needed to perform tests · <b>shorter duration</b> of testing · complete <b>regression tests</b> · test classes beyond the scope of manual testing.",
+      "Slide 78 (Automated Testing Advantages) lists these.",
       S, "Q4 Part 2.2", 6)
 short("F26a-5", 9, "", "Evolution vs servicing vs refactoring",
       "Complete the table using only <b>Yes</b> or <b>No</b>:"
@@ -131,10 +131,10 @@ short("F26a-5", 9, "", "Evolution vs servicing vs refactoring",
             [["Evolution", "Yes", "Yes", "Yes", "No", "No"],
              ["Servicing", "No", "No", "Yes", "No", "No"],
              ["Phase-out", "No", "No", "No", "No", "No"],
-             ["Maintenance", "Yes", "Yes", "Yes", "No", "No"],
+             ["Maintenance", "No", "Yes", "Yes", "No", "No"],
              ["Re-engineering", "Yes", "No", "No", "Yes", "Yes"],
              ["Refactoring", "No", "No", "No", "Yes", "Yes"]]),
-      "Software evolution has no deck in your slides; the answer follows Sommerville ch. 9. <b>Servicing</b> only makes small changes and repairs (no new functionality). In <b>phase-out</b> the software is still used but no further changes are made. "
-      "<b>Re-engineering</b> restructures/rewrites the system without changing its functionality to make it easier to maintain — your Intro slide 9 lists \"Preventive — re-engineering, make system more maintainable\". "
-      "<b>Refactoring</b> is small continuous improvement that slows degradation — Sommerville calls it \"preventative maintenance\". The Maintenance row is the general term (corrective, adaptive, perfective changes).",
+      "Evolution slide 5: <b>servicing</b> only makes small changes and repairs (no new functionality). In <b>phase-out</b> the software is still used but no further changes are made. "
+      "<b>Re-engineering</b> restructures/rewrites the system without changing its functionality to make it easier to maintain (slide 19) — Intro slide 9 lists \"Preventive — re-engineering, make system more maintainable\". "
+      "<b>Refactoring</b> is small continuous improvement that slows degradation — slide 25 calls it \"preventative maintenance\". <b>Maintenance</b>: slide 13 \"does not normally involve major changes to the system's architecture\"; slide 14: it repairs faults, adapts the software, and adds or modifies functionality.",
       S, "Q5", 6, nb="Related slide: Introduction slide 9 (maintenance types — preventive = re-engineering)")

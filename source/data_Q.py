@@ -117,7 +117,7 @@ tf("Q21-2e", 1, 10, "Cost of changes",
 short("Q21-2f", 10, "", "TDD circle of life",
       "Draw the TDD circle of life.",
       "<pre>   ┌──────────────► RED ───────────────┐\n   │      write a failing test          │\n   │                                    ▼\nREFACTOR ◄──────────────────────── GREEN\n clean up the code          write just enough code\n (tests still pass)          to make the test pass</pre>Repeat the cycle for every small piece of functionality.",
-      "TDD (not on your slide decks).",
+      "Testing slides 63 and 64 (Test-Driven Development Cycle: Red, Green, Refactor).",
       S, "Quiz 2 (sec 372) Q2")
 short("Q21-2g", 4, "10, 14–18, 24", "Match clean-code terms",
       "Match the term with the expression that describes it the most.<br><b>Terms:</b> a) Refactoring b) DRY c) SRP d) Coherent identifiers e) Coherent code structure"
@@ -178,7 +178,7 @@ short("Q21-6c", 8, "", "BVA and EP — pizza order",
       "Order Pizza text box: values 1 to 10 are valid (a success message is shown); values 11 to 99 are invalid and an error message appears: \"Only 10 Pizza can be ordered\".<br>a) Identify the equivalence partitions.<br>b) Using Boundary Value Analysis, identify the boundary values.",
       "a) Partitions: <b>invalid ≤ 0</b> · <b>valid 1–10</b> · <b>invalid 11–99</b> (and &gt; 99 if the box allows 3 digits).<br>"
       "b) <b>0, 1, 2, 9, 10, 11</b> (and 98, 99, 100 for the upper limit of the invalid range).",
-      "Software testing (no deck in your slides).",
+      "Testing slide 50: a range gives three partitions. Slide 53: the four essential boundary values for [1 … 10] are 0, 1, 10 and 11; the others are extra neighbours.",
       S, "Quiz 6 (sec 371/373) Q2")
 mcq("Q21-6d", 8, "", "BVA is black box",
     "Boundary value analysis belongs to:",
@@ -193,7 +193,7 @@ mcq("Q21-6e", 8, "", "Non-functional testing",
 short("Q21-6f", 8, "", "Cyclomatic complexity of if/else",
       "What is the cyclomatic complexity of the following code?<pre>A = 10\nIF B &gt; C THEN\n   A = B\nELSE\n   A = C\nENDIF\nPrint A\nPrint B\nPrint C</pre>",
       "One decision (IF) → V(G) = 1 + 1 = <b>2</b>. (Graph: nodes A=10/IF, A=B, A=C, Print → E = 4, N = 4, V = 4 − 4 + 2 = 2.)",
-      "Software testing (no deck in your slides).",
+      "Testing slide 15 shows the if/else graph; slide 23: V(G) = predicates + 1 = E − N + 2.",
       S, "Quiz 6 (sec 372) Q2")
 mcq("Q21-6g", 8, "", "Acceptance testing",
     "Acceptance testing is also known as:",
